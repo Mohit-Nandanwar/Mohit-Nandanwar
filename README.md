@@ -44,7 +44,7 @@
 <div align="center">
   <h3>🛠️ Tech Stack &amp; Focus</h3>
   <p>
-    <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,ts,html,css,tailwind,git,github,vscode&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,html,css,tailwind,git,github,vscode&theme=dark" alt="Tech Stack" />
   </p>
 </div>
 

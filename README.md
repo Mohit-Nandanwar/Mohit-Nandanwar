@@ -1,3 +1,11 @@
+
+<!-- ==================== ANIMATED TYPING SUBTITLE ==================== -->
+<div align="center">
+  <a href="https://github.com/Mohit-Nandanwar">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&lines=B.Tech+IT+Student+%7C+MERN+Stack+Developer;Building+Responsive+Web+Apps+%26+AI+Solutions;Nagpur%2C+India+%E2%80%A2+One+Product+at+a+Time" alt="Typing SVG" />
+  </a>
+</div>
+
 <p align="center">
   <a href="https://github.com/Mohit-Nandanwar?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-Repositories-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />

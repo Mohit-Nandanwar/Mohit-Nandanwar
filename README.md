@@ -1,4 +1,3 @@
-
 <!-- ==================== ANIMATED TYPING SUBTITLE ==================== -->
 <div align="center">
   <a href="https://github.com/Mohit-Nandanwar">
@@ -12,6 +11,9 @@
   </a>
   <a href="https://github.com/Mohit-Nandanwar?tab=overview">
     <img src="https://img.shields.io/badge/View-Activity-6366F1?style=for-the-badge&logo=git&logoColor=white" alt="View Activity" />
+  </a>
+  <a href="./assets/Mohit_Nandanwar_Resume.pdf">
+    <img src="https://img.shields.io/badge/View-Resume-EC4899?style=for-the-badge&logo=readme&logoColor=white" alt="View Resume" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Mohit-Nandanwar&style=for-the-badge&color=10B981&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
@@ -90,6 +92,7 @@
 
 - [Explore @Mohit-Nandanwar — Repositories](https://github.com/Mohit-Nandanwar?tab=repositories)
 - [View Activity Overview](https://github.com/Mohit-Nandanwar?tab=overview)
+- [View Resume (PDF)](./assets/Mohit_Nandanwar_Resume.pdf)
 
 > **BUILDING USEFUL SOFTWARE.**  
 > *One product at a time.*

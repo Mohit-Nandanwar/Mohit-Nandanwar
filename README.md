@@ -81,7 +81,7 @@
 
 👨‍💻 B.Tech IT Student | MERN Stack Developer passionate about building modern web applications and solving real-world problems through technology.
 
-- **What I build:** 🔨 Responsive websites, full-stack web applications, portfolio projects, and AI-powered solutions using modern web technologies.
+- **What I build:** 🔨 Responsive websites, portfolio projects, and AI-powered solutions using modern web technologies.
 - **Current focus:** 🚀 Sharpening my MERN Stack skills.
 
 ## Process
